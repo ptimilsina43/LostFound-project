@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Python/Django Specific (Backend)
+__pycache__/
+*.pyc
+db.sqlite3      # Crucial: This removes the database file from GitHub
+*.sqlite3
+/backend/media
+/backend/static
