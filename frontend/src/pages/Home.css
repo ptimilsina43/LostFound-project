@@ -1,0 +1,16 @@
+.home-container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.home-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.home-text {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #555;
+}
